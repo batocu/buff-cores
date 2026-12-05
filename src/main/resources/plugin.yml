@@ -1,0 +1,5 @@
+name: BuffCores
+version: 1.0.0
+main: com.example.buffcores.BuffCoresPlugin
+api-version: '1.21'
+description: Sınırsız Kuvvet II, Hız II ve Görünmezlik veren zor craftlı çekirdekler
